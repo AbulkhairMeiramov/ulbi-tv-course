@@ -15,13 +15,14 @@ module.exports = {
   },
   plugins: ["react", "@typescript-eslint", "i18next"],
   rules: {
-    "react/jsx-indent": [4, 4],
-    "react/jsx-indent-props": [4, 4],
-    indent: [4, 4],
+    "react/jsx-indent": [2, 2],
+    "react/jsx-indent-props": [2, 2],
+    indent: [2, 2],
     "react/jsx-filename-extension": [
       2,
       { extensions: [".js", ".jsx", ".tsx"] },
     ],
+    quotes: [2, "double"],
     "import/no-unresolved": "off",
     "import/prefer-default-export": "off",
     "no-unused-vars": "warn",
